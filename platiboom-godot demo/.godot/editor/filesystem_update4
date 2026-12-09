@@ -1,0 +1,4 @@
+res://ui/Menu.tscn
+res://systems/Darkness.gdshader
+res://systems/Lantern.gd
+res://enemies/Shooter.tscn
