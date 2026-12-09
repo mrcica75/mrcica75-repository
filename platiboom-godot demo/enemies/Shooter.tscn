@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://cdtcmann7jqx1"]
+
+[ext_resource type="Script" uid="uid://bh5oq6uyts0t0" path="res://enemies/Shooter.gd" id="1"]
+
+[node name="Shooter" type="Node2D" unique_id=435463418]
+script = ExtResource("1")
+max_hp = 4
+body_color = Color(0.663, 0.506, 0.875, 1)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=262561210]
+texture_filter = 1
